@@ -1,3 +1,5 @@
+
+![riskienevalointitaulukko](https://user-images.githubusercontent.com/111054188/187872557-d37eb717-9635-4c14-83aa-a52ac326f5d2.png)
 # Tietoturvan määritelmä
 
 Tietoturvan klassiseen määritelmään kuuluu 3 osa-aluetta:

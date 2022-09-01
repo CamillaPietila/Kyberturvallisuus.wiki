@@ -1,5 +1,3 @@
-
-![riskienevalointitaulukko](https://user-images.githubusercontent.com/111054188/187872557-d37eb717-9635-4c14-83aa-a52ac326f5d2.png)
 # Tietoturvan määritelmä
 
 Tietoturvan klassiseen määritelmään kuuluu 3 osa-aluetta:
@@ -49,3 +47,5 @@ Miten usein riski todennäköisesti realisoituu esim.
 * N. viiden vuoden sisällä 1 pistettä
 * Vuoden parin välein 2 pistettä
 * Useammin 3 pistettä
+
+![riskienevalointitaulukko](https://user-images.githubusercontent.com/111054188/187872557-d37eb717-9635-4c14-83aa-a52ac326f5d2.png)

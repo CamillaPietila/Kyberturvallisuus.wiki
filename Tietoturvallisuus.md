@@ -72,3 +72,5 @@ Tehävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
 * "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
 
 Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
+
+![TietoturvaMindMap](https://user-images.githubusercontent.com/111054188/187905279-f570eb04-f4a4-4901-a268-2057efbee1e9.png)

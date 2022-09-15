@@ -4,7 +4,7 @@
 Varmuuskopioinnin suunnittelussa huomioitavaa:
 
 1. Media, johon varmistetaan: Nauhat, levyt, pilvipalvelut.
-2. Miten usein varmuuskopiointi tehdään, kuinka kauan varmistaminen kestää -> varmuuskopiointistrategiat
+2. Miten usein varmuuskopiot tehdään, kuinka kauan varmistaminen kestää -> varmuuskopiointistrategiat
 
 * Täysvarmistus (full backup): kaikki tiedot varmistetaan ja kaikkien tiedostojen arkistointiatribuutti asetetaan
 * Differentiaalivarmistus (differential backup): kaikki edellisen täysvarmistuksen jälkeen muuttuneet tiedostot varmistetaan, muttei merkitä varmistetuiksi

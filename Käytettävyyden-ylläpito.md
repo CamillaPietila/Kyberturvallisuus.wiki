@@ -1,7 +1,7 @@
 # Käytettävyyden ylläpito
 
 ## Varmuuskopiot
-Varmuuskopioinnin suunnittelussa huomioitavaa:
+Varmuuskopioinnin suunnittelussa huomioitava:
 
 1. Media, johon varmistetaan: Nauhat, levyt, pilvipalvelut.
 2. Miten usein varmuuskopiot tehdään, kuinka kauan varmistaminen kestää -> varmuuskopiointistrategiat
@@ -28,5 +28,5 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 
 Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)
 
-Palauttamista pitää säännöllisesti testata testiympäristössä, varmistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
+**Palauttamista pitää säännöllisesti testata testiympäristössä** , varmistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
 

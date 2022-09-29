@@ -24,11 +24,12 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, j
 
 ## SQL Server palvelutilit
 Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: 
-```
-Name	Type	Description	
-DBAgent	User		
-DBAnalysis	User		
-DBIntegration	User		
-DBServer	User		
-``` 
+
+| Name	| Type | Description|	
+|---|---|---|
+DBAgent | User |
+DBAnalysis | User |	
+DBIntegration | User |		
+DBServer | User |		
+
 

@@ -19,17 +19,19 @@ Asetukset: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\2022092
 ```
 Täydellinen konfiguraatio löytyy [tästä](https://github.com/CamillaPietila/Kyberturvallisuus/files/9672025/ConfigurationFile.txt)
 
-##Palomuuri
-Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
+
 
 ## SQL Server palvelutilit
 Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: 
 
 | Name	| Type | Description|	
 |---|---|---|
-DBAgent | User |
-DBAnalysis | User |	
-DBIntegration | User |		
-DBServer | User |		
+DBAgent | User | Hallinta-agentti 
+DBAnalysis | User | SQL Server Analysis Service
+DBIntegration | User |	SQL Integration Services (SIS)
+DBServer | User | SQL Server Database engine
+
+##Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
 
 

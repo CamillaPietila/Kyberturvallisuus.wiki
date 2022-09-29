@@ -17,3 +17,8 @@ Palautushakemisto C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\
 
 Asetukset: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112533\ConfigurationFile.ini
 ```
+Täydellinen konfiguraatio löytyy [tästä](https://github.com/CamillaPietila/Kyberturvallisuus/files/9672025/ConfigurationFile.txt)
+
+##Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`. 
+

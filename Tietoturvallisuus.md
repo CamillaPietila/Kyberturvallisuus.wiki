@@ -74,3 +74,7 @@ Tehävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
 Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
 
 ![TietoturvaMindMap](https://user-images.githubusercontent.com/111054188/187905279-f570eb04-f4a4-4901-a268-2057efbee1e9.png)
+
+# VM-Virtuaaliympäristö
+![Verkkoympäristö](https://user-images.githubusercontent.com/111054188/192960809-de2df83b-8ccb-4225-bf9f-f8f4bd3c40d4.png)
+

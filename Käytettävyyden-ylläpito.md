@@ -30,3 +30,30 @@ Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaaliko
 
 **Palauttamista pitää säännöllisesti testata testiympäristössä** , varmistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
 
+'''
+-- ESIMERKKI TIETOKANNAN HÄNTÄLOKIN LUOMISTA JA TÄYSVARMISTUKSEN JA HÄNTÄLOKIN PALAUTUKSESTA
+-- Siirry hallintatietokantaan
+USE master;
+GO
+-- Yritä ottaa tuhoutunut tietokantaa ONLINE-tilaan
+ALTER DATABASE Laiterekisteri SET ONLINE;
+GO
+-- Varmuuskopioi transaktioloki
+-- Transaktioloki tuhotaan aina täysivarmistuksen ottamisen jälkeen, joten lokissa on vain uusia tapahtumia
+-- Varaudutaan virhesiin CONTINUE_AFTER_ERROR-määreellä -> jatkaa suoritusta virheidstä huolimatta.
+BACKUP LOG Laiterekisteri
+TO DISK = 'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Backup\LaiterekisteriTailLog.log'
+WITH CONTINUE_AFTER_ERROR;
+GO
+
+-- Palautetaan viimeinen täysvarmistus tietodostosta
+RESTORE DATABASE Laiterekisteri
+FROM DISK = 'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Backup\Laiterekisteri.bak'
+WITH NORECOVERY;
+GO
+
+-- Palautetaan häntäloki 
+RESTORE LOG Laiterekisteri
+FROM DISK = 'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Backup\LaiterekisteriTailLog.log';
+GO
+'''

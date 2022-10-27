@@ -30,7 +30,7 @@ Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaaliko
 
 **Palauttamista pitää säännöllisesti testata testiympäristössä** , varmistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
 
-'''
+```
 -- ESIMERKKI TIETOKANNAN HÄNTÄLOKIN LUOMISTA JA TÄYSVARMISTUKSEN JA HÄNTÄLOKIN PALAUTUKSESTA
 -- Siirry hallintatietokantaan
 USE master;
@@ -56,4 +56,4 @@ GO
 RESTORE LOG Laiterekisteri
 FROM DISK = 'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Backup\LaiterekisteriTailLog.log';
 GO
-'''
+```

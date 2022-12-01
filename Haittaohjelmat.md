@@ -22,3 +22,17 @@ sovellukset ja liikennöinti-protokollat / portit
 * Varoittavat / estävät normaalista poikkeavia
 ohjelmistotoimintoja
 * Eli tarkkailevat mm. kiintolevyn / muistin käsittelyä
+
+
+**Puhdistus, disinfect**
+* Pyrkii poistamaan virustartunnan tiedostosta
+varsinaista tietoa muuttamatta
+* Ei aina onnistu
+**Poisto, remove**
+* Poistaa tartunnan saaneen tiedoston
+* Voi aiheuttaa ongelmia koneen käytössä
+<br>
+ Osa torjuntasovelluksista sisältää myös
+karanteenijärjestelmän. Silloin tartunnan
+saanut tiedosto eristetään kunnes
+puhdistus onnistuu.

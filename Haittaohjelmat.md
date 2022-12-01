@@ -1,3 +1,4 @@
+# TARTUNTA
 Virus aktivoituu vain ajettaessa
 * aktivoitumisen jälkeen virus voi toimia tausta-
 ohjelmana
@@ -7,7 +8,7 @@ tahansa muu sovellus
 * Osa sovelluksista voi automaattisesti aktivoida
 viruksen
 
-
+# VIRUKSEN HAVAITSEMINEN
 **Tiedostot ja keskusmuisti**
 * Löytyminen perustuu merkkijono-hakuun
 * Virustunnisteet tallennettuna päivittyvässä
@@ -23,6 +24,7 @@ sovellukset ja liikennöinti-protokollat / portit
 ohjelmistotoimintoja
 * Eli tarkkailevat mm. kiintolevyn / muistin käsittelyä
 
+# HOITO TARTUNNAN JÄLKEEN
 
 **Puhdistus, disinfect**
 * Pyrkii poistamaan virustartunnan tiedostosta

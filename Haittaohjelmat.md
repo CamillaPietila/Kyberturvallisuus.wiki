@@ -49,3 +49,4 @@ löytyy tarkoitusta varten tehtyjä erikoisohjelmia.
 muistettava asennuksissa
 
 [F-Secure Policy Manager 15.30](https://www.withsecure.com/en/support/product-support/business-suite/policy-manager#download)
+[F-Secure Client Security 15.30](https://www.withsecure.com/en/support/product-support/business-suite/client-security)

@@ -47,3 +47,4 @@ löytyy tarkoitusta varten tehtyjä erikoisohjelmia.
 * Mm. Ad-aware ja Spybot
 * Nykyään monissa virustorjuntaohjelmissa mukana,
 muistettava asennuksissa
+

@@ -38,3 +38,12 @@ varsinaista tietoa muuttamatta
 karanteenijärjestelmän. Silloin tartunnan
 saanut tiedosto eristetään kunnes
 puhdistus onnistuu.
+
+
+### HAITTAOHJELMISTO
+Virustorjuntaohjelmistot eivät välttämättä löydä
+haittaohjelmia. Niiden etsimiseen ja valvontaan
+löytyy tarkoitusta varten tehtyjä erikoisohjelmia.
+* Mm. Ad-aware ja Spybot
+* Nykyään monissa virustorjuntaohjelmissa mukana,
+muistettava asennuksissa
